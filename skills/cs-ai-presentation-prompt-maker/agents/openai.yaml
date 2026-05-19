@@ -1,0 +1,4 @@
+interface:
+  display_name: "Presentation Prompt Maker"
+  short_description: "Create interview presentation prompts for projects"
+  default_prompt: "Use $cs-ai-presentation-prompt-maker to create PPT and visual prompts for my AI project interview."

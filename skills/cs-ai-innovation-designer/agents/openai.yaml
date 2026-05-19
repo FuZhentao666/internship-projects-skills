@@ -1,0 +1,4 @@
+interface:
+  display_name: "Innovation Designer"
+  short_description: "Design practical interview-ready AI project innovations"
+  default_prompt: "Use $cs-ai-innovation-designer to design practical innovation upgrades for my CS/AI internship project."

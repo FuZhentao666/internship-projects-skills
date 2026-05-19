@@ -1,0 +1,4 @@
+interface:
+  display_name: "Optional Repro Train"
+  short_description: "Gate optional reproduction and training work"
+  default_prompt: "Use $cs-ai-optional-repro-train to estimate or run optional reproduction and training only when I explicitly ask."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "JD Project Scout"
+  short_description: "Find JD-matched CS/AI projects for interviews"
+  default_prompt: "Use $cs-ai-jd-project-scout to analyze my JD and shortlist interview-ready CS/AI projects."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume STAR Packager"
+  short_description: "Write quantified STAR bullets for CS/AI resumes"
+  default_prompt: "Use $cs-ai-resume-star-packager to turn my project into quantified STAR resume bullets."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Deep Dive"
+  short_description: "Explain AI project architecture for interviews"
+  default_prompt: "Use $cs-ai-architecture-deep-dive to explain this project architecture for internship interviews."

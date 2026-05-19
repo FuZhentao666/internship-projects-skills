@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Deep Dive"
+  short_description: "Explain core CS/AI project code paths"
+  default_prompt: "Use $cs-ai-code-deep-dive to extract and explain the core code paths of this AI project."

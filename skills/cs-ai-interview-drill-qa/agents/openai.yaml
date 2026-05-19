@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interview Drill QA"
+  short_description: "Generate deep CS/AI project interview drills"
+  default_prompt: "Use $cs-ai-interview-drill-qa to drill me on project architecture, code, and innovation questions."

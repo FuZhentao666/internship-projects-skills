@@ -1,0 +1,4 @@
+interface:
+  display_name: "CS/AI Intern Flow"
+  short_description: "Orchestrate CS/AI internship project preparation"
+  default_prompt: "Use $cs-ai-intern-project-flow to guide my CS/AI internship project from JD matching to interview defense."
